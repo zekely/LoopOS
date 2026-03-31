@@ -51,7 +51,7 @@ Instead of just tracking activities, the goal is to create a system that learns 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```bash
 loopos/
@@ -78,7 +78,7 @@ loopos/
 
 ---
 
-## ⚙️ Running Locally
+## Running Locally
 
 ```bash
 cd backend
